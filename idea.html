@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Find My Team | Idea2Team</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-8 py-5 flex justify-between items-center">
+
+      <a href="index.html" class="text-2xl font-bold">
+        Idea<span class="text-orange-500">2</span>Team
+      </a>
+
+      <a href="start.html"
+         class="text-slate-600 hover:text-orange-500 font-medium">
+        ← Back
+      </a>
+
+    </div>
+  </nav>
+
+
+  <!-- HEADER -->
+  <section class="hero text-white py-16 text-center">
+
+    <div class="max-w-3xl mx-auto px-8">
+
+      <div class="text-5xl">💡</div>
+
+      <h1 class="text-4xl md:text-5xl font-bold mt-4">
+        Find My Team
+      </h1>
+
+      <p class="text-slate-300 mt-5 text-lg">
+        Tell us about your idea and we'll help you identify
+        the teammates you need to bring it to life.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- FORM -->
+  <section class="py-16">
+
+    <div class="max-w-3xl mx-auto px-8">
+
+      <div class="bg-white rounded-2xl shadow-lg p-8 md:p-10">
+
+        <h2 class="text-2xl font-bold">
+          Tell us about your idea
+        </h2>
+
+        <p class="text-gray-500 mt-2">
+          Fill in the details below.
+        </p>
+
+
+        <form class="mt-8 space-y-6"
+              onsubmit="showMessage(event)">
+
+          <!-- PROJECT NAME -->
+          <div>
+            <label class="font-semibold">
+              Project / Idea Name
+            </label>
+
+            <input
+              type="text"
+              required
+              placeholder="Example: Smart Campus App"
+              class="w-full mt-2 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-400">
+          </div>
+
+
+          <!-- IDEA DESCRIPTION -->
+          <div>
+            <label class="font-semibold">
+              Describe Your Idea
+            </label>
+
+            <textarea
+              required
+              rows="5"
+              placeholder="Explain your project idea..."
+              class="w-full mt-2 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-400"></textarea>
+          </div>
+
+
+          <!-- SKILLS -->
+          <div>
+            <label class="font-semibold">
+              Skills Needed
+            </label>
+
+            <input
+              type="text"
+              required
+              placeholder="Example: Java, Python, UI/UX, AI"
+              class="w-full mt-2 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-400">
+          </div>
+
+
+          <!-- TEAM SIZE -->
+          <div>
+            <label class="font-semibold">
+              Number of Teammates Needed
+            </label>
+
+            <select
+              required
+              class="w-full mt-2 px-4 py-3 border rounded-lg">
+
+              <option value="">Select team size</option>
+              <option>1 teammate</option>
+              <option>2 teammates</option>
+              <option>3 teammates</option>
+              <option>4+ teammates</option>
+
+            </select>
+          </div>
+
+
+          <!-- SUBMIT -->
+          <button
+            type="submit"
+            class="w-full bg-orange-500 hover:bg-orange-600 text-white py-4 rounded-full font-semibold text-lg">
+
+            Find Suitable Teammates 🚀
+
+          </button>
+
+        </form>
+
+
+        <!-- SUCCESS MESSAGE -->
+        <div
+          id="message"
+          class="hidden mt-8 p-5 bg-green-50 border border-green-200 rounded-xl text-green-700 text-center">
+
+          🎉 Your idea has been submitted!
+
+          <br>
+
+          Idea2Team will help you find suitable teammates
+          based on your requirements.
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-white py-10">
+
+    <div class="text-center">
+
+      <h3 class="text-2xl font-bold">
+        Idea<span class="text-orange-500">2</span>Team
+      </h3>
+
+      <p class="text-slate-400 mt-3">
+        Ideas to Teams. Teams to Innovation.
+      </p>
+
+      <p class="text-slate-500 text-sm mt-5">
+        © 2026 Idea2Team. All rights reserved.
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script>
+    function showMessage(event) {
+
+      event.preventDefault();
+
+      document.getElementById("message").classList.remove("hidden");
+
+      window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth"
+      });
+
+    }
+  </script>
+
+</body>
+
+</html>
