@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Enhance My Project | Idea2Team</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-8 py-5 flex justify-between items-center">
+
+      <a href="index.html" class="text-2xl font-bold">
+        Idea<span class="text-orange-500">2</span>Team
+      </a>
+
+      <a href="start.html"
+         class="text-slate-600 hover:text-orange-500 font-medium">
+        ← Back
+      </a>
+
+    </div>
+  </nav>
+
+
+  <!-- HEADER -->
+  <section class="hero text-white py-16 text-center">
+
+    <div class="max-w-3xl mx-auto px-8">
+
+      <div class="text-5xl">🚀</div>
+
+      <h1 class="text-4xl md:text-5xl font-bold mt-4">
+        Enhance My Project
+      </h1>
+
+      <p class="text-slate-300 mt-5 text-lg">
+        Already have an idea and a team?
+        Tell us about your project and discover ways to make it better.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- FORM -->
+  <section class="py-16">
+
+    <div class="max-w-3xl mx-auto px-8">
+
+      <div class="bg-white rounded-2xl shadow-lg p-8 md:p-10">
+
+        <h2 class="text-2xl font-bold">
+          Tell us about your project
+        </h2>
+
+        <p class="text-gray-500 mt-2">
+          Give us a few details so we can suggest improvements.
+        </p>
+
+
+        <form class="mt-8 space-y-6"
+              onsubmit="enhanceProject(event)">
+
+          <!-- PROJECT NAME -->
+          <div>
+            <label class="font-semibold">
+              Project Name
+            </label>
+
+            <input
+              type="text"
+              required
+              placeholder="Example: Smart Campus Management"
+              class="w-full mt-2 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-400">
+          </div>
+
+
+          <!-- DESCRIPTION -->
+          <div>
+            <label class="font-semibold">
+              Project Description
+            </label>
+
+            <textarea
+              required
+              rows="5"
+              placeholder="Describe what your project does..."
+              class="w-full mt-2 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-400"></textarea>
+          </div>
+
+
+          <!-- TEAM SKILLS -->
+          <div>
+            <label class="font-semibold">
+              Team Skills
+            </label>
+
+            <input
+              type="text"
+              required
+              placeholder="Example: Java, Python, UI/UX, SQL"
+              class="w-full mt-2 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-400">
+          </div>
+
+
+          <!-- TECHNOLOGY -->
+          <div>
+            <label class="font-semibold">
+              Technology Used
+            </label>
+
+            <select
+              required
+              class="w-full mt-2 px-4 py-3 border rounded-lg">
+
+              <option value="">Select technology</option>
+              <option>Web Development</option>
+              <option>Artificial Intelligence</option>
+              <option>Machine Learning</option>
+              <option>Cloud Computing</option>
+              <option>Mobile Development</option>
+              <option>IoT</option>
+              <option>Other</option>
+
+            </select>
+          </div>
+
+
+          <!-- IMPROVEMENT AREA -->
+          <div>
+            <label class="font-semibold">
+              What would you like to improve?
+            </label>
+
+            <select
+              required
+              class="w-full mt-2 px-4 py-3 border rounded-lg">
+
+              <option value="">Select an area</option>
+              <option>Features</option>
+              <option>User Interface</option>
+              <option>Technology</option>
+              <option>Performance</option>
+              <option>Innovation</option>
+              <option>Overall Project</option>
+
+            </select>
+          </div>
+
+
+          <!-- SUBMIT -->
+          <button
+            type="submit"
+            class="w-full bg-orange-500 hover:bg-orange-600 text-white py-4 rounded-full font-semibold text-lg">
+
+            Get Improvement Suggestions 🚀
+
+          </button>
+
+        </form>
+
+
+        <!-- SUGGESTIONS -->
+        <div id="suggestions" class="hidden mt-10">
+
+          <h2 class="text-2xl font-bold text-center">
+            ✨ Suggested Improvements
+          </h2>
+
+          <div class="mt-6 space-y-4">
+
+            <div class="border rounded-xl p-5">
+              <h3 class="font-bold">
+                💡 Add Innovative Features
+              </h3>
+
+              <p class="text-gray-600 mt-2">
+                Consider adding features that solve a real student
+                problem and make your project more useful.
+              </p>
+            </div>
+
+
+            <div class="border rounded-xl p-5">
+              <h3 class="font-bold">
+                🎨 Improve User Experience
+              </h3>
+
+              <p class="text-gray-600 mt-2">
+                Keep the interface simple, responsive and easy
+                for students to navigate.
+              </p>
+            </div>
+
+
+            <div class="border rounded-xl p-5">
+              <h3 class="font-bold">
+                ☁️ Consider Modern Technologies
+              </h3>
+
+              <p class="text-gray-600 mt-2">
+                Explore AI, cloud services or automation where
+                they can add meaningful value to your project.
+              </p>
+            </div>
+
+
+            <div class="border rounded-xl p-5">
+              <h3 class="font-bold">
+                📈 Plan for Scalability
+              </h3>
+
+              <p class="text-gray-600 mt-2">
+                Design your project so that more users,
+                features and data can be supported in the future.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-white py-10">
+
+    <div class="text-center">
+
+      <h3 class="text-2xl font-bold">
+        Idea<span class="text-orange-500">2</span>Team
+      </h3>
+
+      <p class="text-slate-400 mt-3">
+        Ideas to Teams. Teams to Innovation.
+      </p>
+
+      <p class="text-slate-500 text-sm mt-5">
+        © 2026 Idea2Team. All rights reserved.
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script>
+    function enhanceProject(event) {
+
+      event.preventDefault();
+
+      document.getElementById("suggestions").classList.remove("hidden");
+
+      document.getElementById("suggestions").scrollIntoView({
+        behavior: "smooth"
+      });
+
+    }
+  </script>
+
+</body>
+
+</html>
